@@ -51,6 +51,21 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="cyber-intro">
+    <div class="cyber-intro-visual" aria-hidden="true">
+      <p class="cyber-intro-kicker">SECURITY PORTFOLIO <span>// 2026</span></p>
+      <p class="cyber-intro-command">
+        <span class="cyber-command-text">INITIALIZING SECURITY PORTFOLIO</span>
+        <span class="cyber-intro-cursor">_</span>
+      </p>
+      <p class="cyber-intro-name">Raj Bhadrannavar</p>
+      <p class="cyber-intro-focus">VAPT <span>·</span> APPSEC <span>·</span> AI SECURITY</p>
+      <div class="cyber-intro-progress"><span></span></div>
+      <p class="cyber-intro-status"><span>[ READY ]</span> Explore the work below.</p>
+    </div>
+    <button class="cyber-intro-skip" type="button">Skip intro</button>
+  </div>
+
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Raj Bhadrannavar, home">raj<span>.</span></a>
     <nav aria-label="Main navigation">
@@ -257,6 +272,22 @@
     });
 
     updateThemeToggle();
+
+    const cyberIntro = document.querySelector(".cyber-intro");
+    if (cyberIntro) {
+      let introTimeout;
+      const dismissCyberIntro = () => {
+        window.clearTimeout(introTimeout);
+        cyberIntro.remove();
+      };
+
+      cyberIntro.querySelector(".cyber-intro-skip").addEventListener("click", dismissCyberIntro);
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        dismissCyberIntro();
+      } else {
+        introTimeout = window.setTimeout(dismissCyberIntro, 5000);
+      }
+    }
   </script>
 </body>
 </html>
