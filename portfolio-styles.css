@@ -311,7 +311,34 @@ h2 {
 
 .notes-section { padding-block: 100px 110px; background: var(--paper-deep); }
 .notes-heading { margin-bottom: 38px; }
+.notes-summary { width: min(100%, 380px); }
 .notes-heading .section-summary { max-width: 380px; }
+
+.academy-rank {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.academy-rank-label {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.academy-rank-value {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 500;
+  white-space: nowrap;
+}
 
 .lab-list { border-top: 1px solid var(--line-strong); }
 
