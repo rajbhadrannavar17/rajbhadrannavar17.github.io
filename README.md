@@ -1,4 +1,4 @@
-# Raj — Security Engineering
+# Raj — Security Engineer
 
 Portfolio of application security, VAPT automation, AI security, and detection engineering projects.
 
