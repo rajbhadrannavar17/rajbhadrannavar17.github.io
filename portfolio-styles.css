@@ -385,6 +385,10 @@ h2 {
   white-space: nowrap;
 }
 
+.rank-proof { margin: 18px 0 0; }
+.rank-proof img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); }
+.rank-proof figcaption { margin-top: 7px; color: var(--muted); font-size: 10px; }
+
 .lab-list { border-top: 1px solid var(--line-strong); }
 
 .lab-row {
